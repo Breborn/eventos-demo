@@ -1,4 +1,4 @@
-/* QUINTA MIRADOR • Cotizador de Eventos & Galería Editorial */
+/* EVENTOS • Cotizador de Eventos & Galería Editorial */
 const WA_EVENTOS = '56956823670';
 
 const SPACES = [
@@ -30,7 +30,7 @@ const PACKAGES = {
     {
       id: 'solo_recinto_mat',
       tag: 'Solo Infraestructura',
-      name: 'Arriendo Exclusivo Quinta',
+      name: 'Arriendo Exclusivo Parcela',
       priceLabel: 'Desde $1.450.000 fijo',
       baseFixed: 1450000,
       perGuest: 0,
@@ -83,7 +83,7 @@ const PACKAGES = {
       priceLabel: '$1.100.000 fijo',
       baseFixed: 1100000,
       perGuest: 0,
-      items: ['Exclusividad total de la quinta', 'Parrillas, freezer y cocina equipada', 'Piscina con salvavidas (opcional)', 'Mobiliario para hasta 180 pax'],
+      items: ['Exclusividad total del recinto', 'Parrillas, freezer y cocina equipada', 'Piscina con salvavidas (opcional)', 'Mobiliario para hasta 180 pax'],
     },
   ],
   paseos: [
@@ -255,7 +255,7 @@ function updateQuote() {
 
   const exText = exSelected.length ? exSelected.map((e) => e.name).join(', ') : 'Solo modalidad base';
   const msg =
-    `¡Hola Quinta Mirador! 👋 Soy *${client}* y quiero cotizar fecha para un evento:\n\n` +
+    `¡Hola Centro de Eventos! 👋 Soy *${client}* y quiero cotizar fecha para un evento:\n\n` +
     `🎪 *Tipo:* ${evType}\n` +
     `📅 *Fecha tentativa:* ${evDate}\n` +
     `👥 *Invitados aprox.:* ${guests} personas\n` +

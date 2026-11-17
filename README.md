@@ -1,4 +1,4 @@
-# Quinta Mirador — Maqueta Centro de Eventos & Parcelas (Breborn.cl)
+# Centro de Eventos — Maqueta Centro de Eventos & Parcelas (Breborn.cl)
 
 Demostración editorial para centros de eventos, parcelas con piscina/quincho y banquetería en la V Región, con cotizador instantáneo de invitados y envío directo al WhatsApp.
 
