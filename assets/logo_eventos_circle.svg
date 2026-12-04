@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300">
+  <defs>
+    <path id="arcTop" d="M 38,150 A 112,112 0 0,1 262,150" fill="none"/>
+    <path id="arcBottom" d="M 262,150 A 112,112 0 0,1 38,150" fill="none"/>
+    <radialGradient id="bgGrad" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#FFFDF9"/>
+      <stop offset="75%" stop-color="#FBF6EE"/>
+      <stop offset="100%" stop-color="#EFE4D2"/>
+    </radialGradient>
+    <filter id="subtleShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+
+  <!-- Outer Base Cream Circle -->
+  <circle cx="150" cy="150" r="144" fill="url(#bgGrad)" stroke="#B87D3E" stroke-width="4" filter="url(#subtleShadow)"/>
+
+  <!-- Outer Beaded Ring -->
+  <circle cx="150" cy="150" r="136" fill="none" stroke="#223528" stroke-width="1.5" stroke-dasharray="3.5 3" opacity="0.78"/>
+
+  <!-- Inner Framing Rings -->
+  <circle cx="150" cy="150" r="96" fill="none" stroke="#B87D3E" stroke-width="2" opacity="0.9"/>
+  <circle cx="150" cy="150" r="92" fill="none" stroke="#223528" stroke-width="0.75" opacity="0.4"/>
+
+  <!-- Top Curved Text -->
+  <text font-family="'Space Mono', 'Plus Jakarta Sans', sans-serif" font-size="10.2" font-weight="700" fill="#1F2E23" letter-spacing="2.8">
+    <textPath href="#arcTop" startOffset="50%" text-anchor="middle">
+      SALÓN • QUINCHO &amp; BANQUETERÍA
+    </textPath>
+  </text>
+
+  <!-- Bottom Curved Text -->
+  <text font-family="'Space Mono', 'Plus Jakarta Sans', sans-serif" font-size="9.8" font-weight="700" fill="#8C5926" letter-spacing="2.8">
+    <textPath href="#arcBottom" startOffset="50%" text-anchor="middle">
+      • MATRIMONIOS &amp; EMPRESAS •
+    </textPath>
+  </text>
+
+  <!-- Decorative Stars on Equator -->
+  <text x="31" y="153" font-size="11" fill="#B87D3E" text-anchor="middle">✦</text>
+  <text x="269" y="153" font-size="11" fill="#B87D3E" text-anchor="middle">✦</text>
+
+  <!-- Center Illustration: Glass & Timber Pavilion + Bistro Lights + Sparkle -->
+  <g transform="translate(150, 108)" text-anchor="middle">
+    <!-- Bistro String Garland -->
+    <path d="M-28,-8 Q0,0 28,-8" fill="none" stroke="#B87D3E" stroke-width="1.2"/>
+    <circle cx="-18" cy="-5" r="2" fill="#D89A4E"/>
+    <circle cx="0" cy="-3" r="2" fill="#D89A4E"/>
+    <circle cx="18" cy="-5" r="2" fill="#D89A4E"/>
+
+    <!-- Pavilion Gable Roof -->
+    <polygon points="0,-24 -24,-6 24,-6" fill="none" stroke="#1F2E23" stroke-width="2.2" stroke-linejoin="round"/>
+    <polygon points="0,-19 -17,-6 17,-6" fill="#FFF2D6" stroke="#B87D3E" stroke-width="1.2"/>
+
+    <!-- Pavilion Pillars & Arch -->
+    <line x1="-18" y1="-6" x2="-18" y2="12" stroke="#1F2E23" stroke-width="2"/>
+    <line x1="18" y1="-6" x2="18" y2="12" stroke="#1F2E23" stroke-width="2"/>
+    <line x1="-8" y1="-6" x2="-8" y2="12" stroke="#B87D3E" stroke-width="1.3"/>
+    <line x1="8" y1="-6" x2="8" y2="12" stroke="#B87D3E" stroke-width="1.3"/>
+    <path d="M-8,3 A8,8 0 0,1 8,3" fill="none" stroke="#B87D3E" stroke-width="1.3"/>
+
+    <!-- Sparkle Top -->
+    <text x="0" y="-26" font-size="9" fill="#B87D3E" text-anchor="middle">✦</text>
+
+    <!-- Base Terrace & River Wave -->
+    <line x1="-26" y1="12" x2="26" y2="12" stroke="#1F2E23" stroke-width="1.8" stroke-linecap="round"/>
+    <path d="M-24,16 Q-12,13.5 0,16 T24,16" fill="none" stroke="#B87D3E" stroke-width="1.6" stroke-linecap="round"/>
+  </g>
+
+  <!-- Main Brand Title: EVENTOS -->
+  <text x="150" y="159" font-family="'Cormorant Garamond', 'Playfair Display', Georgia, serif" font-size="27" font-weight="800" fill="#1F2E23" text-anchor="middle" letter-spacing="3.2">
+    EVENTOS
+  </text>
+
+  <!-- Divider Line -->
+  <line x1="112" y1="168" x2="188" y2="168" stroke="#B87D3E" stroke-width="1.2" stroke-linecap="round"/>
+  <circle cx="150" cy="168" r="2" fill="#223528"/>
+
+  <!-- Tagline -->
+  <text x="150" y="183" font-family="'Space Mono', 'Plus Jakarta Sans', monospace" font-size="8.4" font-weight="700" fill="#7A583B" text-anchor="middle" letter-spacing="2.2">
+    BOSQUE, RÍO &amp; GALA
+  </text>
+  <text x="150" y="198" font-family="'Caveat', cursive" font-size="14" font-weight="700" fill="#B87D3E" text-anchor="middle">
+    Sur de Chile
+  </text>
+</svg>

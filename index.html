@@ -3,281 +3,677 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
-  <title>EVENTOS • Centro de Eventos &amp; Parcelas | V Región</title>
-  <meta name="description" content="Centro de eventos campestre, pabellón de cristal y carpa de gala en la V Región para matrimonios, eventos de empresas y celebraciones inolvidables.">
+  <title>EVENTOS • Salón, Quincho &amp; Banquetería | Sur de Chile</title>
+  <meta name="description" content="Centro de eventos en bosque nativo y ribera de río en Valdivia. Pabellón de cristal, gran quincho de fuegos y banquetería de autor. Revisa disponibilidad en calendario y cotiza tu evento o coordina visita.">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Caveat:wght@600;700&family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Fraunces:opsz,wght@9..144,600;9..144,700;9..144,800;9..144,900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="style.css?v=2.0">
+  <link rel="stylesheet" href="style.css?v=3.0">
 </head>
 <body>
 
   <!-- Top Announcement Bar (Breborn) -->
-  <aside class="top-bar">
-    <div class="container top-bar-inner">
-      <span>Proyecto de página creado por <a href="https://breborn.cl" target="_blank" rel="noopener">Breborn</a></span>
-      <a href="https://wa.me/56956823670?text=%C2%A1Hola%20Breborn!%20Me%20encant%C3%B3%20la%20maqueta%20para%20centro%20de%20eventos.%20Quiero%20una%20web%20as%C3%AD%20para%20mi%20negocio." target="_blank" rel="noopener" class="top-bar-cta">
+  <aside class="breborn-top-bar">
+    <div class="breborn-container">
+      <div class="breborn-center-msg">
+        <span class="breborn-pulse"></span>
+        <span class="breborn-text">Proyecto de página creado por <a href="https://breborn.cl" target="_blank" rel="noopener"><strong>Breborn</strong></a></span>
+      </div>
+      <a href="https://wa.me/56956823670?text=%C2%A1Hola%20Breborn!%20Me%20encant%C3%B3%20la%20muestra%20de%20Eventos%20y%20Banqueter%C3%ADa.%20Quiero%20cotizar%20una%20p%C3%A1gina%20web%20para%20mi%20negocio." target="_blank" rel="noopener" class="breborn-btn">
         Cotizar mi página ➔
       </a>
     </div>
   </aside>
 
-  <!-- Navbar (Dark Glass Breborn Style) -->
-  <header class="navbar navbar-dark">
-    <div class="container nav-inner">
-      <a href="#" class="brand">
-        <span class="brand-monogram">QM</span>
-        <span class="brand-copy">
-          <strong>EVENTOS</strong>
-          <small>EVENTOS • PARCELAS &amp; MATRIMONIOS • V REGIÓN</small>
-        </span>
-      </a>
+  <!-- Luminous Two-Tier Centered Header (CAFÉ + CABAÑAS Family) -->
+  <header class="navbar-campus" id="navbar">
+    <div class="nav-container-campus">
+      <div class="campus-logo-wrap">
+        <a href="#" class="campus-logo-link" aria-label="Inicio Eventos Sur de Chile">
+          <div class="campus-logo-badge">
+            <img src="assets/logo_eventos_circle.svg" alt="EVENTOS • Salón, Quincho y Banquetería Sur de Chile" class="campus-logo-img">
+          </div>
+        </a>
+      </div>
 
-      <nav class="nav-links">
-        <a href="#espacios">Espacios &amp; Capacidades</a>
-        <a href="#paquetes">Paquetes</a>
-        <a href="#galeria">Galería</a>
-        <a href="#cotizador">Cotizador</a>
-      </nav>
+      <nav class="campus-nav-row" aria-label="Navegación Principal">
+        <a href="#espacios" class="campus-nav-link">Espacios</a>
+        <a href="#paquetes" class="campus-nav-link">Formatos</a>
+        <a href="#galeria" class="campus-nav-link">Galería &amp; Ubicación</a>
 
-      <div class="nav-actions">
-        <a href="#cotizador" class="btn btn-bronze">Consultar Fecha ➔</a>
-        <button class="mobile-toggle" id="mobileToggle" type="button" aria-label="Menú">
-          <span></span><span></span><span></span>
+        <div class="nav-cta-pair">
+          <button type="button" class="btn-nav-visit" data-open-flow="visita">
+            📍 Coordinar Visita
+          </button>
+          <button type="button" class="btn-nav-quote" data-open-flow="cotizar">
+            ✨ Cotizar Evento
+          </button>
+        </div>
+
+        <button class="mobile-menu-btn" id="mobileMenuBtn" type="button" aria-label="Abrir menú" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
         </button>
+      </nav>
+    </div>
+
+    <!-- Mobile Dropdown Menu -->
+    <div class="mobile-nav-drawer" id="mobileNavDrawer">
+      <a href="#espacios" class="m-nav-item">🏛️ Espacios &amp; Capacidades</a>
+      <a href="#paquetes" class="m-nav-item">🥂 Formatos &amp; Banquetería</a>
+      <a href="#galeria" class="m-nav-item">📸 Galería &amp; Recepción</a>
+      <div class="m-nav-actions">
+        <button type="button" class="btn-hero-primary btn-full" data-open-flow="cotizar">✨ Cotizar Evento</button>
+        <button type="button" class="btn-hero-secondary-dark btn-full" data-open-flow="visita">📍 Coordinar Visita</button>
       </div>
     </div>
   </header>
 
-  <div class="mobile-menu" id="mobileMenu">
-    <a href="#espacios" class="m-link">🏛️ Espacios &amp; Capacidades</a>
-    <a href="#paquetes" class="m-link">✨ Paquetes &amp; Producciones</a>
-    <a href="#galeria" class="m-link">📸 Galería Editorial</a>
-    <a href="#cotizador" class="m-link">💬 Simular Cotización WhatsApp</a>
-  </div>
-
-  <!-- Full-Bleed Cinematic Hero (Breborn Style: Background video across the entire lead) -->
-  <section class="hero hero-fullbleed">
-    <div class="hero-bg-media">
-      <video id="heroBgVideo" class="hero-bg-video" autoplay loop muted playsinline preload="auto" poster="assets/hero_eventos_poster.jpg">
-        <source src="assets/hero_eventos_bg.mp4" type="video/mp4">
-        <img src="assets/hero_eventos_poster.jpg" alt="Centro de Eventos Centro de Eventos">
-      </video>
-      <div class="hero-bg-overlay"></div>
+  <!-- Full-Bleed Luminous Photo Carousel Hero (PAN + CABAÑAS Style, Zero Dark Filters) -->
+  <section class="hero-carousel-section" id="inicio">
+    <div class="hero-slides" id="heroSlides">
+      <div class="hero-slide active" data-slide="0">
+        <img src="assets/hero_pabellon_bosque.jpg" alt="Pabellón de madera nativa y cristal frente al río en Valdivia" fetchpriority="high">
+      </div>
+      <div class="hero-slide" data-slide="1">
+        <img src="assets/quincho_fuegos_sur.jpg" alt="Gran Quincho Sureño de madera y piedra con fogón y parrilla gourmet" loading="lazy">
+      </div>
+      <div class="hero-slide" data-slide="2">
+        <img src="assets/jardin_ceremonia_rio.jpg" alt="Ceremonia al aire libre junto al río entre arrayanes en Valdivia" loading="lazy">
+      </div>
+      <div class="hero-slide" data-slide="3">
+        <img src="assets/banqueteria_coctel_sur.jpg" alt="Banquetería de autor y coctelería gourmet sureña" loading="lazy">
+      </div>
     </div>
 
-    <div class="container hero-fullbleed-content">
-      <div class="hero-live-badge-row">
-        <span class="video-live-tag">
-          <span class="pulse-indicator"></span> Atmósfera en Movimiento • Gala &amp; Jardín de Luces
-        </span>
-        <button id="videoSoundBtn" class="video-sound-toggle" type="button" aria-label="Activar audio de fondo">
-          <span id="soundIcon">🔇</span> <span id="soundText">Activar Audio</span>
-        </button>
-      </div>
+    <div class="hero-scrim"></div>
 
-      <span class="eyebrow eyebrow-light">LIMACHE &amp; V REGIÓN • AGENDA ABIERTA 2026 / 2027</span>
+    <div class="hero-content-wrap">
+      <button type="button" class="hero-pill-badge" data-open-flow="cotizar">
+        <span>🟢 Agenda 2026 / 2027 Abierta • Valdivia &amp; Sur de Chile ➔</span>
+      </button>
 
-      <h1 class="hero-title hero-title-light">
-        El lugar perfecto para<br>
-        <em>tus celebraciones inolvidables.</em>
-      </h1>
+      <h1 class="hero-main-title" id="heroMainTitle">CELEBRACIONES EN EL SUR</h1>
+      <p class="hero-script-subtitle" id="heroScriptSub">Bosque, Río &amp; Banquetería</p>
 
-      <p class="hero-sub hero-sub-light">
-        Pabellón de cristal, carpa de gala bajo las estrellas y praderas naturales para matrimonios, eventos corporativos y ocasiones especiales. Cotiza tu fecha en segundos y coordina tu visita presencial.
+      <p class="hero-lead-copy" id="heroLeadCopy">
+        Pabellón de coigüe y cristal, gran quincho de fuegos y jardines ribereños con <strong>100% de exclusividad por fecha</strong>. Marca tu día en el calendario en línea para ver disponibilidad inmediata.
       </p>
 
-      <div class="hero-cta-row hero-cta-center">
-        <a href="#cotizador" class="btn btn-bronze btn-glow">Cotizar Mi Evento ➔</a>
-        <a href="#espacios" class="btn btn-glass">Ver Espacios &amp; Capacidades</a>
-        <a href="https://wa.me/56956823670?text=%C2%A1Hola!%20Quiero%20coordinar%20una%20visita%20a%20Quinta%20Mirador." target="_blank" rel="noopener" class="btn btn-wa">
-          <span>💬</span> Coordinar Visita
-        </a>
-      </div>
-
-      <div class="hero-metrics-glass">
-        <div class="metric-glass-card">
-          <strong>40 a 300</strong>
-          <span>Invitados en salones y exteriores</span>
-        </div>
-        <div class="metric-glass-card">
-          <strong>90 autos</strong>
-          <span>Estacionamiento privado con guardias</span>
-        </div>
-        <div class="metric-glass-card">
-          <strong>100% Exclusivo</strong>
-          <span>Un solo evento por fecha</span>
-        </div>
-        <div class="metric-glass-card">
-          <strong>Atención Dedicada</strong>
-          <span>Asesoría y coordinación integral</span>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Spaces & Capacities -->
-  <section class="section section-light" id="espacios">
-    <div class="container">
-      <div class="section-head">
-        <div>
-          <span class="kicker">AMBIENTES VERSÁTILES</span>
-          <h2 class="section-title">Tres escenarios dentro de una <em>sola parcela</em></h2>
-        </div>
-        <p class="muted-lead">Desde matrimonios de gala bajo cristal hasta paseos de curso o jornadas corporativas junto a la piscina.</p>
-      </div>
-
-      <div class="spaces-grid" id="spacesGrid"></div>
-    </div>
-  </section>
-
-  <!-- Packages by Event Type (Tabs) -->
-  <section class="section section-ivory" id="paquetes">
-    <div class="container">
-      <div class="section-head">
-        <div>
-          <span class="kicker">FORMATOS &amp; EXPERIENCIAS</span>
-          <h2 class="section-title">Elige el formato de tu <em>celebración</em></h2>
-        </div>
-
-        <div class="tab-pills" id="packageTabs">
-          <button class="pill active" data-tab="matrimonios" type="button">💍 Matrimonios</button>
-          <button class="pill" data-tab="empresas" type="button">🏢 Empresas &amp; Fin de Año</button>
-          <button class="pill" data-tab="paseos" type="button">🏊 Paseos &amp; Cumpleaños</button>
-        </div>
-      </div>
-
-      <div class="packages-grid" id="packagesGrid"></div>
-    </div>
-  </section>
-
-  <!-- Editorial Gallery Lookbook + Lightbox -->
-  <section class="section section-dark" id="galeria">
-    <div class="container">
-      <div class="section-head light">
-        <div>
-          <span class="kicker">LOOKBOOK DEL RECINTO</span>
-          <h2 class="section-title">Detalles que convencen <em>antes de la visita</em></h2>
-        </div>
-        <div class="tab-pills dark" id="galleryFilters">
-          <button class="pill active" data-gfilter="all" type="button">Todos</button>
-          <button class="pill" data-gfilter="banquete" type="button">Banquete &amp; Cristal</button>
-          <button class="pill" data-gfilter="jardin" type="button">Jardín &amp; Golden Hour</button>
-          <button class="pill" data-gfilter="quincho" type="button">Piscina &amp; Quincho</button>
-        </div>
-      </div>
-
-      <div class="gallery-grid" id="galleryGrid"></div>
-    </div>
-  </section>
-
-  <!-- Instant Event Quote Calculator -->
-  <section class="section section-ivory" id="cotizador">
-    <div class="container quote-layout">
-      <div class="quote-form-card">
-        <span class="kicker">COTIZADOR INSTANTÁNEO POR WHATSAPP</span>
-        <h2 class="section-title">Arma tu presupuesto en <em>30 segundos</em></h2>
-        <p class="muted-lead">Mueve el deslizador de invitados y selecciona tus extras para recibir disponibilidad exacta y ficha PDF en tu WhatsApp.</p>
-
-        <div class="form-row-2">
-          <div class="f-group">
-            <label for="evType">Tipo de Evento</label>
-            <select id="evType">
-              <option value="Matrimonio">💍 Matrimonio / Boda</option>
-              <option value="Evento Empresa / Fin de Año">🏢 Empresa / Jornada o Paseo</option>
-              <option value="Cumpleaños / Aniversario">🎉 Cumpleaños / Aniversario</option>
-              <option value="Graduación / Paseo de Curso">🎓 Graduación / Paseo Escolar</option>
-            </select>
-          </div>
-          <div class="f-group">
-            <label for="evDate">Fecha tentativa (o mes)</label>
-            <input type="date" id="evDate">
-          </div>
-        </div>
-
-        <div class="f-group slider-box">
-          <div class="slider-top">
-            <label for="evGuests">Invitados estimados</label>
-            <strong id="evGuestsLabel">120 personas</strong>
-          </div>
-          <input type="range" id="evGuests" min="40" max="300" step="10" value="120">
-          <div class="slider-scale"><span>40 pax</span><span>150 pax</span><span>300 pax</span></div>
-        </div>
-
-        <div class="f-group">
-          <label for="evPackage">Modalidad del Recinto</label>
-          <select id="evPackage"></select>
-        </div>
-
-        <div class="f-group">
-          <label>Servicios Adicionales (opcional)</label>
-          <div class="extras-checks" id="evExtrasList"></div>
-        </div>
-
-        <div class="form-row-2">
-          <div class="f-group">
-            <label for="evClient">Tu Nombre</label>
-            <input type="text" id="evClient" placeholder="Ej: Matías &amp; Francisca">
-          </div>
-          <div class="f-group">
-            <label for="evNotes">Notas especiales</label>
-            <input type="text" id="evNotes" placeholder="Ej: Ceremonia civil al aire libre">
-          </div>
-        </div>
-      </div>
-
-      <aside class="quote-summary-card">
-        <span class="kicker">RESUMEN REFERENCIAL</span>
-        <h3>Tu Evento en Centro de Eventos</h3>
-        <div class="s-row"><span>Evento</span><strong id="sumEvType">Matrimonio</strong></div>
-        <div class="s-row"><span>Invitados</span><strong id="sumEvGuests">120 personas</strong></div>
-        <div class="s-row"><span>Modalidad</span><strong id="sumEvModality">—</strong></div>
-        <div class="s-row"><span>Base estimada</span><strong id="sumEvBase">$0</strong></div>
-        <div class="s-row"><span>Adicionales (<span id="sumEvExCount">0</span>)</span><strong id="sumEvExtras">$0</strong></div>
-
-        <div class="s-total">
-          <span>Inversión Estimada</span>
-          <strong id="sumEvTotal">$0</strong>
-        </div>
-
-        <a href="#" id="sendEvWaBtn" target="_blank" rel="noopener" class="btn btn-wa btn-block">
-          💬 Enviar Cotización por WhatsApp
-        </a>
-        <button type="button" id="copyEvBtn" class="btn btn-outline btn-block" style="margin-top: 10px;">
-          📋 Copiar resumen para WhatsApp
+      <!-- Strictly the TWO requested primary CTAs -->
+      <div class="hero-cta-group">
+        <button type="button" class="btn-hero-primary" data-open-flow="cotizar">
+          ✨ Cotizar Evento
         </button>
-        <p class="tiny-note">* Valores referenciales de demostración. Confirmamos fecha libre y menú personalizado directo por chat.</p>
-      </aside>
+        <button type="button" class="btn-hero-secondary" data-open-flow="visita">
+          📍 Coordinar Visita
+        </button>
+      </div>
+    </div>
+
+    <!-- Carousel Controls -->
+    <button type="button" class="carousel-arrow prev" id="heroPrev" aria-label="Foto anterior">‹</button>
+    <button type="button" class="carousel-arrow next" id="heroNext" aria-label="Siguiente foto">›</button>
+
+    <div class="carousel-dots" id="heroDots">
+      <button type="button" class="c-dot active" data-dot="0" aria-label="Pabellón de Bosque"></button>
+      <button type="button" class="c-dot" data-dot="1" aria-label="Gran Quincho & Fuegos"></button>
+      <button type="button" class="c-dot" data-dot="2" aria-label="Jardín del Río"></button>
+      <button type="button" class="c-dot" data-dot="3" aria-label="Banquetería Sureña"></button>
+    </div>
+  </section>
+
+  <!-- Key Highlights Strip -->
+  <section class="highlights-strip">
+    <div class="section-container highlights-grid">
+      <div class="hl-item">
+        <strong>30 a 280 pax</strong>
+        <span>Salón climatizado, quincho y jardines</span>
+      </div>
+      <div class="hl-item">
+        <strong>1 Evento por Día</strong>
+        <span>Exclusividad total del recinto y ribera</span>
+      </div>
+      <div class="hl-item">
+        <strong>Cocina &amp; Fuegos</strong>
+        <span>Banquetería propia o arriendo de espacio</span>
+      </div>
+      <div class="hl-item">
+        <strong>Disponibilidad Online</strong>
+        <span>Calendario instantáneo de fechas libres</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 50/50 Interactive Cursive Split Showcase (CAFÉ Signature) -->
+  <section class="split-showcase-campus" aria-label="Mundos del Recinto">
+    <a href="#espacios" class="split-pane-campus">
+      <img src="assets/hero_pabellon_bosque.jpg" alt="Salón Pabellón y Gran Quincho en Valdivia" loading="lazy">
+      <div class="split-pane-overlay">
+        <span class="split-cursive">Recinto</span>
+        <span class="split-caption">Pabellón, Quincho &amp; Río ➔</span>
+      </div>
+    </a>
+    <a href="#paquetes" class="split-pane-campus">
+      <img src="assets/banqueteria_coctel_sur.jpg" alt="Banquetería sureña y coctelería de autor" loading="lazy">
+      <div class="split-pane-overlay">
+        <span class="split-cursive">Banquetería</span>
+        <span class="split-caption">Fuegos, Cenas &amp; Cóctel ➔</span>
+      </div>
+    </a>
+  </section>
+
+  <!-- 2x2 Spaces & Services Grid -->
+  <section class="section section-sand-texture" id="espacios">
+    <div class="section-container">
+      <div class="section-header text-center">
+        <span class="editorial-kicker">ARQUITECTURA SUREÑA &amp; GASTRONOMÍA</span>
+        <h2 class="section-title-editorial">Cuatro escenarios para <span class="text-terracotta">celebrar a tu medida</span></h2>
+        <p class="section-subtitle-editorial">
+          Combina nuestro pabellón vidriado, el gran quincho de piedra y madera o los jardines frente al río, o contrata nuestra banquetería en tu propia locación.
+        </p>
+      </div>
+
+      <div class="spaces-grid-2x2" id="spacesGrid"></div>
+    </div>
+  </section>
+
+  <!-- Event Formats & Packages -->
+  <section class="section section-cream-clean" id="paquetes">
+    <div class="section-container">
+      <div class="section-header text-center">
+        <span class="editorial-kicker">PROPUESTAS TRANSPARENTES</span>
+        <h2 class="section-title-editorial">Formatos pensados para <span class="text-terracotta">cada celebración</span></h2>
+        <p class="section-subtitle-editorial">
+          Elige una modalidad base para pre-cargarla directamente en el cotizador con calendario de disponibilidad.
+        </p>
+
+        <div class="filter-tabs" id="packageTabs">
+          <button class="f-tab active" data-tab="matrimonios" type="button">💍 Matrimonios</button>
+          <button class="f-tab" data-tab="empresas" type="button">🏢 Empresas &amp; Fin de Año</button>
+          <button class="f-tab" data-tab="quincho" type="button">🔥 Quincho &amp; Cumpleaños</button>
+          <button class="f-tab" data-tab="banqueteria" type="button">🥂 Solo Banquetería</button>
+        </div>
+      </div>
+
+      <div class="packages-grid-3" id="packagesGrid"></div>
+    </div>
+  </section>
+
+  <!-- Editorial Lifestyle Gallery + Pinned Visits Board (CAFÉ + CABAÑAS Style) -->
+  <section class="section section-sand-texture" id="galeria">
+    <div class="section-container">
+      <div class="section-header text-center">
+        <span class="editorial-kicker">DETALLES QUE MARCAN LA DIFERENCIA</span>
+        <h2 class="section-title-editorial">Experiencia integral en <span class="text-terracotta">Valdivia &amp; Los Ríos</span></h2>
+      </div>
+
+      <div class="editorial-4-grid" id="galleryGrid"></div>
+
+      <!-- Pinned Glass Reception & Visits Schedule Board -->
+      <div class="pinned-board-wrap">
+        <div class="pinned-pin" aria-hidden="true"></div>
+        <div class="pinned-glass-board">
+          <div class="board-left">
+            <img src="assets/logo_eventos_circle.svg" alt="Sello Eventos Sur de Chile" class="board-seal">
+            <div>
+              <span class="board-kicker">RECORRIDOS GUIADOS &amp; DEGUSTACIÓN</span>
+              <h3 class="board-title">RIBERA SUR • CAMINO CABO BLANCO KM 6</h3>
+              <p class="board-sub">Valdivia, Región de Los Ríos • Estacionamiento privado para 85 vehículos, grupo electrógeno de respaldo y accesibilidad universal.</p>
+            </div>
+          </div>
+          <div class="board-right">
+            <div class="board-schedule-row">
+              <span>Visitas Presenciales</span>
+              <strong>Mar a Dom • 10:30 a 18:30 hrs</strong>
+            </div>
+            <div class="board-schedule-row">
+              <span>Horario Eventos Noche</span>
+              <strong>Exclusivo hasta las 04:30 hrs</strong>
+            </div>
+            <div class="board-actions">
+              <button type="button" class="btn-board-visit" data-open-flow="visita">📍 Coordinar Visita</button>
+              <button type="button" class="btn-board-quote" data-open-flow="cotizar">✨ Cotizar Evento</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- UNIFIED CONSULTATION HUB: Calendar + Availability + Parameters + Mandatory Contact Form -> WhatsApp -->
+  <section class="section section-cream-clean" id="consulta">
+    <div class="section-container">
+      <div class="section-header text-center">
+        <span class="editorial-kicker">AGENDA EN LÍNEA &amp; ATENCIÓN DIRECTA</span>
+        <h2 class="section-title-editorial" id="hubHeading">Revisa disponibilidad y <span class="text-terracotta">cotiza tu evento</span></h2>
+        <p class="section-subtitle-editorial" id="hubSubheading">
+          Marca tu fecha en el calendario para comprobar disponibilidad al instante, ajusta los parámetros de tu celebración y completa tus datos de contacto para continuar directo por WhatsApp.
+        </p>
+
+        <!-- Dual Mode Switcher: ONLY the 2 Official Flows -->
+        <div class="flow-mode-switcher" role="tablist" aria-label="Tipo de solicitud">
+          <button type="button" class="flow-mode-btn active" id="tabBtnCotizar" data-switch-flow="cotizar" role="tab" aria-selected="true">
+            <span>✨</span>
+            <div>
+              <strong>Cotizar Evento</strong>
+              <small>Disponibilidad + presupuesto completo</small>
+            </div>
+          </button>
+          <button type="button" class="flow-mode-btn" id="tabBtnVisita" data-switch-flow="visita" role="tab" aria-selected="false">
+            <span>📍</span>
+            <div>
+              <strong>Coordinar Visita</strong>
+              <small>Agendar recorrido presencial al recinto</small>
+            </div>
+          </button>
+        </div>
+      </div>
+
+      <!-- ==================== FLOW 1: COTIZAR EVENTO ==================== -->
+      <div class="consultation-layout" id="flowCotizarPanel">
+        <div class="consult-main-card">
+
+          <!-- STEP 1: Interactive Availability Calendar -->
+          <div class="step-block">
+            <div class="step-header">
+              <span class="step-badge">Paso 1</span>
+              <div>
+                <h3 class="step-title">Marca la fecha de tu evento en el calendario</h3>
+                <p class="step-desc">Selecciona cualquier día para verificar automáticamente si el recinto está disponible.</p>
+              </div>
+            </div>
+
+            <div class="calendar-widget">
+              <div class="cal-topbar">
+                <button type="button" class="cal-nav-btn" id="evCalPrev" aria-label="Mes anterior">‹</button>
+                <strong class="cal-month-label" id="evCalMonthLabel">Mes 2027</strong>
+                <button type="button" class="cal-nav-btn" id="evCalNext" aria-label="Mes siguiente">›</button>
+              </div>
+
+              <div class="cal-legend">
+                <span><i class="dot-avail"></i> Disponible</span>
+                <span><i class="dot-hold"></i> En evaluación (sin abono)</span>
+                <span><i class="dot-booked"></i> Reservado</span>
+              </div>
+
+              <div class="cal-weekdays">
+                <span>Lun</span><span>Mar</span><span>Mié</span><span>Jue</span><span>Vie</span><span>Sáb</span><span>Dom</span>
+              </div>
+
+              <div class="cal-days-grid" id="evCalGrid"></div>
+
+              <!-- Automatic Availability Banner -->
+              <div class="cal-status-banner" id="evAvailabilityBanner" aria-live="polite"></div>
+            </div>
+          </div>
+
+          <!-- STEP 2: All Event Consultation Parameters -->
+          <div class="step-block">
+            <div class="step-header">
+              <span class="step-badge">Paso 2</span>
+              <div>
+                <h3 class="step-title">Parámetros de tu evento</h3>
+                <p class="step-desc">Reúne aquí todos los detalles para calcular una referencia inmediata y precisa.</p>
+              </div>
+            </div>
+
+            <div class="form-grid-2">
+              <div class="field-group">
+                <label for="evType">Tipo de Celebración</label>
+                <select id="evType">
+                  <option value="Matrimonio / Boda">💍 Matrimonio / Boda</option>
+                  <option value="Evento Corporativo / Fin de Año">🏢 Empresa / Jornada o Fin de Año</option>
+                  <option value="Cumpleaños / Aniversario">🎉 Cumpleaños / Aniversario</option>
+                  <option value="Graduación / Gala">🎓 Graduación / Gala</option>
+                  <option value="Solo Banquetería en Locación Externa">🥂 Solo Banquetería a Domicilio</option>
+                </select>
+              </div>
+
+              <div class="field-group">
+                <label for="evSchedule">Jornada Preferida</label>
+                <select id="evSchedule">
+                  <option value="Jornada Completa / Noche (hasta 04:30)">🌙 Jornada Completa / Fiesta Noche</option>
+                  <option value="Jornada Día / Almuerzo & Tarde (11:00 a 20:00)">☀️ Jornada Día / Almuerzo &amp; Tarde</option>
+                  <option value="Cóctel Sunset / Tarde-Noche">🌅 Cóctel Sunset &amp; Recepción</option>
+                </select>
+              </div>
+
+              <div class="field-group">
+                <label for="evSpace">Espacio Principal</label>
+                <select id="evSpace"></select>
+              </div>
+
+              <div class="field-group">
+                <label for="evPackage">Modalidad / Formato</label>
+                <select id="evPackage"></select>
+              </div>
+            </div>
+
+            <div class="field-group slider-card">
+              <div class="slider-header-row">
+                <label for="evGuests">Cantidad estimada de invitados</label>
+                <strong class="guests-pill" id="evGuestsLabel">120 invitados</strong>
+              </div>
+              <input type="range" id="evGuests" min="30" max="280" step="10" value="120">
+              <div class="slider-marks">
+                <span>30 pax</span>
+                <span>100 pax</span>
+                <span>180 pax</span>
+                <span>280 pax</span>
+              </div>
+            </div>
+
+            <div class="field-group">
+              <label class="group-label">Servicios Adicionales Opcionales <small>(0 seleccionados por defecto)</small></label>
+              <div class="extras-grid-2" id="evExtrasGrid"></div>
+            </div>
+          </div>
+
+          <!-- STEP 3: Mandatory Basic Contactability Form -->
+          <div class="step-block step-block-last" id="evContactBlock">
+            <div class="step-header">
+              <span class="step-badge">Paso 3</span>
+              <div>
+                <h3 class="step-title">Tus datos de contacto</h3>
+                <p class="step-desc">Completa tus datos básicos para respaldar tu cotización formal y abrir el chat directo de WhatsApp.</p>
+              </div>
+            </div>
+
+            <div class="form-grid-2">
+              <div class="field-group">
+                <label for="evName">Nombre y Apellido <span class="req">*</span></label>
+                <input type="text" id="evName" placeholder="Ej: Camila Rojas" autocomplete="name" required>
+              </div>
+
+              <div class="field-group">
+                <label for="evPhone">Teléfono / WhatsApp <span class="req">*</span></label>
+                <input type="tel" id="evPhone" placeholder="Ej: +56 9 8765 4321" autocomplete="tel" required>
+              </div>
+
+              <div class="field-group">
+                <label for="evEmail">Correo Electrónico <span class="req">*</span></label>
+                <input type="email" id="evEmail" placeholder="Ej: camila@correo.cl" autocomplete="email" required>
+              </div>
+
+              <div class="field-group">
+                <label for="evOrg">Comuna o Empresa <span class="opt">(opcional)</span></label>
+                <input type="text" id="evOrg" placeholder="Ej: Valdivia / Austral S.A.">
+              </div>
+            </div>
+
+            <div class="field-group">
+              <label for="evNotes">Comentarios o requerimientos especiales <span class="opt">(opcional)</span></label>
+              <textarea id="evNotes" rows="2" placeholder="Ej: Ceremonia frente al río, menú vegetariano para 15 invitados..."></textarea>
+            </div>
+
+            <div class="form-alert" id="evFormAlert" hidden></div>
+          </div>
+        </div>
+
+        <!-- Sticky Summary Sidebar for Cotizar Evento -->
+        <aside class="consult-summary-card">
+          <span class="summary-kicker">RESUMEN DE CONSULTA</span>
+          <h3 class="summary-title">Tu Cotización de Evento</h3>
+
+          <div class="summary-avail-pill" id="sumEvAvailPill">🟢 Fecha Disponible</div>
+
+          <div class="summary-rows">
+            <div class="sum-row"><span>Fecha marcada</span><strong id="sumEvDate">—</strong></div>
+            <div class="sum-row"><span>Celebración</span><strong id="sumEvType">Matrimonio / Boda</strong></div>
+            <div class="sum-row"><span>Jornada</span><strong id="sumEvSchedule">Jornada Completa</strong></div>
+            <div class="sum-row"><span>Espacio</span><strong id="sumEvSpace">—</strong></div>
+            <div class="sum-row"><span>Formato</span><strong id="sumEvPkg">—</strong></div>
+            <div class="sum-row"><span>Invitados</span><strong id="sumEvGuests">120 invitados</strong></div>
+            <div class="sum-row"><span>Base estimada</span><strong id="sumEvBase">$0</strong></div>
+            <div class="sum-row"><span>Adicionales (<span id="sumEvExCount">0</span>)</span><strong id="sumEvExtras">$0</strong></div>
+          </div>
+
+          <div class="summary-total-box">
+            <span>Inversión Referencial</span>
+            <strong id="sumEvTotal">$0</strong>
+          </div>
+
+          <div class="contact-ready-indicator" id="evContactStatus">
+            📋 Completa nombre, teléfono y correo en el Paso 3 para derivar a WhatsApp
+          </div>
+
+          <button type="button" class="btn-wa-submit" id="submitCotizarWaBtn">
+            <span>💬</span> Cotizar Evento por WhatsApp
+          </button>
+
+          <p class="summary-footnote">
+            Al presionar el botón validaremos tus datos de contacto y se abrirá WhatsApp con todos los parámetros de tu evento listos para enviar.
+          </p>
+        </aside>
+      </div>
+
+      <!-- ==================== FLOW 2: COORDINAR VISITA ==================== -->
+      <div class="consultation-layout" id="flowVisitaPanel" hidden>
+        <div class="consult-main-card">
+
+          <!-- STEP 1: Visit Date Calendar & Time Slot -->
+          <div class="step-block">
+            <div class="step-header">
+              <span class="step-badge">Paso 1</span>
+              <div>
+                <h3 class="step-title">Elige el día y horario para visitar el recinto</h3>
+                <p class="step-desc">Atendemos visitas personalizadas de martes a domingo con nuestra coordinadora de eventos.</p>
+              </div>
+            </div>
+
+            <div class="calendar-widget">
+              <div class="cal-topbar">
+                <button type="button" class="cal-nav-btn" id="visCalPrev" aria-label="Mes anterior">‹</button>
+                <strong class="cal-month-label" id="visCalMonthLabel">Mes 2026</strong>
+                <button type="button" class="cal-nav-btn" id="visCalNext" aria-label="Mes siguiente">›</button>
+              </div>
+
+              <div class="cal-legend">
+                <span><i class="dot-avail"></i> Día con horarios libres</span>
+                <span><i class="dot-booked"></i> Lunes cerrado por mantención / Sin cupo</span>
+              </div>
+
+              <div class="cal-weekdays">
+                <span>Lun</span><span>Mar</span><span>Mié</span><span>Jue</span><span>Vie</span><span>Sáb</span><span>Dom</span>
+              </div>
+
+              <div class="cal-days-grid" id="visCalGrid"></div>
+
+              <div class="cal-status-banner" id="visAvailabilityBanner" aria-live="polite"></div>
+            </div>
+
+            <div class="field-group" style="margin-top: 1.15rem;">
+              <label class="group-label">Bloque Horario de Visita</label>
+              <div class="slot-pills-row" id="visTimeSlots">
+                <button type="button" class="slot-pill active" data-slot="Mañana (10:30 a 12:30 hrs)">🌅 Mañana • 10:30 – 12:30</button>
+                <button type="button" class="slot-pill" data-slot="Mediodía (13:00 a 15:00 hrs)">☀️ Mediodía • 13:00 – 15:00</button>
+                <button type="button" class="slot-pill" data-slot="Tarde (16:00 a 18:30 hrs)">🌇 Tarde • 16:00 – 18:30</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- STEP 2: Brief Context of Their Event -->
+          <div class="step-block">
+            <div class="step-header">
+              <span class="step-badge">Paso 2</span>
+              <div>
+                <h3 class="step-title">Cuéntanos qué celebración estás organizando</h3>
+                <p class="step-desc">Así preparamos el recorrido mostrando los montajes y espacios ideales para tu grupo.</p>
+              </div>
+            </div>
+
+            <div class="form-grid-3">
+              <div class="field-group">
+                <label for="visEventType">Tipo de Evento</label>
+                <select id="visEventType">
+                  <option value="Matrimonio / Boda">💍 Matrimonio / Boda</option>
+                  <option value="Evento Empresa / Fin de Año">🏢 Evento Empresa</option>
+                  <option value="Cumpleaños / Aniversario">🎉 Cumpleaños / Quincho</option>
+                  <option value="Graduación / Gala">🎓 Graduación / Gala</option>
+                </select>
+              </div>
+
+              <div class="field-group">
+                <label for="visEstGuests">Invitados estimados</label>
+                <select id="visEstGuests">
+                  <option value="30 a 60 personas">30 a 60 personas</option>
+                  <option value="60 a 120 personas" selected>60 a 120 personas</option>
+                  <option value="120 a 200 personas">120 a 200 personas</option>
+                  <option value="Más de 200 personas">Más de 200 personas</option>
+                </select>
+              </div>
+
+              <div class="field-group">
+                <label for="visAttendees">Asistentes a la visita</label>
+                <select id="visAttendees">
+                  <option value="2 personas (pareja / organizadores)">2 personas</option>
+                  <option value="1 persona">1 persona</option>
+                  <option value="3 a 4 personas (familia / comité)">3 a 4 personas</option>
+                </select>
+              </div>
+            </div>
+          </div>
+
+          <!-- STEP 3: Mandatory Contactability Form for Visit -->
+          <div class="step-block step-block-last" id="visContactBlock">
+            <div class="step-header">
+              <span class="step-badge">Paso 3</span>
+              <div>
+                <h3 class="step-title">Datos de contacto para agendar la visita</h3>
+                <p class="step-desc">Te enviaremos la ubicación GPS exacta de acceso privado y confirmación de portón.</p>
+              </div>
+            </div>
+
+            <div class="form-grid-2">
+              <div class="field-group">
+                <label for="visName">Nombre y Apellido <span class="req">*</span></label>
+                <input type="text" id="visName" placeholder="Ej: Matías González" autocomplete="name" required>
+              </div>
+
+              <div class="field-group">
+                <label for="visPhone">Teléfono / WhatsApp <span class="req">*</span></label>
+                <input type="tel" id="visPhone" placeholder="Ej: +56 9 8765 4321" autocomplete="tel" required>
+              </div>
+
+              <div class="field-group">
+                <label for="visEmail">Correo Electrónico <span class="req">*</span></label>
+                <input type="email" id="visEmail" placeholder="Ej: matias@correo.cl" autocomplete="email" required>
+              </div>
+
+              <div class="field-group">
+                <label for="visTentativeMonth">Mes tentativo del evento <span class="opt">(opcional)</span></label>
+                <input type="text" id="visTentativeMonth" placeholder="Ej: Noviembre 2027">
+              </div>
+            </div>
+
+            <div class="field-group">
+              <label for="visNotes">Consultas previas para el recorrido <span class="opt">(opcional)</span></label>
+              <textarea id="visNotes" rows="2" placeholder="Ej: Nos gustaría ver el Pabellón de Cristal y probar opciones de banquetería..."></textarea>
+            </div>
+
+            <div class="form-alert" id="visFormAlert" hidden></div>
+          </div>
+        </div>
+
+        <!-- Sticky Summary Sidebar for Coordinar Visita -->
+        <aside class="consult-summary-card">
+          <span class="summary-kicker">AGENDAMIENTO PRESENCIAL</span>
+          <h3 class="summary-title">Tu Visita Guiada</h3>
+
+          <div class="summary-avail-pill" id="sumVisAvailPill">🟢 Horario Disponible</div>
+
+          <div class="summary-rows">
+            <div class="sum-row"><span>Día de visita</span><strong id="sumVisDate">—</strong></div>
+            <div class="sum-row"><span>Bloque horario</span><strong id="sumVisSlot">Mañana (10:30 a 12:30 hrs)</strong></div>
+            <div class="sum-row"><span>Evento de interés</span><strong id="sumVisType">Matrimonio / Boda</strong></div>
+            <div class="sum-row"><span>Aforo estimado</span><strong id="sumVisGuests">60 a 120 personas</strong></div>
+            <div class="sum-row"><span>Asistentes visita</span><strong id="sumVisAttendees">2 personas</strong></div>
+            <div class="sum-row"><span>Ubicación</span><strong>Ribera Sur Km 6, Valdivia</strong></div>
+          </div>
+
+          <div class="summary-visit-perk">
+            <strong>🥂 Incluye recepción de cortesía</strong>
+            <span>Recorrido privado de 45 min por Pabellón, Gran Quincho y Jardín del Río junto a productora.</span>
+          </div>
+
+          <div class="contact-ready-indicator" id="visContactStatus">
+            📋 Completa nombre, teléfono y correo en el Paso 3 para confirmar por WhatsApp
+          </div>
+
+          <button type="button" class="btn-wa-submit" id="submitVisitaWaBtn">
+            <span>💬</span> Coordinar Visita por WhatsApp
+          </button>
+
+          <p class="summary-footnote">
+            Al confirmar se validarán tus datos y se abrirá WhatsApp con tu solicitud de visita lista para enviar.
+          </p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- Commercial Breborn Banner -->
+  <section class="breborn-promo-section">
+    <div class="section-container">
+      <div class="breborn-promo-card">
+        <div>
+          <span class="promo-tag">DISEÑO WEB PROFESIONAL • BREBORN.CL</span>
+          <h3>¿Tienes un Centro de Eventos, Quincho o Banquetería?</h3>
+          <p>Implementamos tu sitio web con calendario de disponibilidad, filtro de prospectos calificados y cotizador directo a WhatsApp en 4 a 5 días hábiles.</p>
+        </div>
+        <a href="https://wa.me/56956823670?text=%C2%A1Hola%20Breborn!%20Vi%20la%20muestra%20de%20Eventos%20y%20quiero%20una%20p%C3%A1gina%20as%C3%AD%20para%20mi%20centro%20de%20eventos%20o%20banqueter%C3%ADa." target="_blank" rel="noopener" class="btn-promo-breborn">
+          Quiero esta web para mi negocio ➔
+        </a>
+      </div>
     </div>
   </section>
 
   <!-- Footer -->
-  <footer class="footer">
-    <div class="container footer-inner">
-      <div>
-        <strong>EVENTOS • Limache &amp; Valle del Marga Marga</strong>
-        <p>Eventos exclusivos con estacionamiento privado, planta eléctrica y cocina industrial equipada.</p>
+  <footer class="footer-editorial">
+    <div class="section-container footer-grid">
+      <div class="footer-brand-col">
+        <img src="assets/logo_eventos_circle.svg" alt="EVENTOS Sur de Chile" class="footer-seal">
+        <div>
+          <strong>EVENTOS • Bosque, Río &amp; Banquetería</strong>
+          <p>Muestra demostrativa para centros de eventos, quinchos y banqueteras del Sur de Chile. Valdivia, Región de Los Ríos.</p>
+        </div>
       </div>
-      <div class="footer-right">
-        <span>Proyecto de página creado por <a href="https://breborn.cl" target="_blank" rel="noopener">Breborn</a> • Entrega en 5 días hábiles</span>
-        <a href="https://wa.me/56956823670?text=%C2%A1Hola%20Edo!%20Quiero%20cotizar%20una%20web%20como%20Quinta%20Mirador%20para%20mi%20centro%20de%20eventos." target="_blank" rel="noopener" class="footer-wa">Quiero esta web para mi recinto ➔</a>
+
+      <div class="footer-cta-col">
+        <div class="footer-btn-pair">
+          <button type="button" class="btn-nav-visit" data-open-flow="visita">📍 Coordinar Visita</button>
+          <button type="button" class="btn-nav-quote" data-open-flow="cotizar">✨ Cotizar Evento</button>
+        </div>
+        <span class="footer-credit">Proyecto de página creado por <a href="https://breborn.cl" target="_blank" rel="noopener"><strong>Breborn</strong></a></span>
       </div>
     </div>
   </footer>
 
-  <!-- Lightbox Modal -->
-  <div class="lightbox" id="lightbox">
-    <button type="button" class="lb-close" id="lbClose">✕</button>
-    <div class="lb-content">
-      <img id="lbImg" src="assets/hero_eventos.jpg" alt="Vista ampliada Centro de Eventos">
+  <!-- Non-Overlapping Sticky Action Bar (auto-hides on hero and inside #consulta) -->
+  <div class="sticky-dual-bar" id="stickyDualBar" aria-hidden="true">
+    <div class="sticky-bar-info">
+      <strong id="stickyBarTitle">Agenda 2026 / 2027 Abierta</strong>
+      <span id="stickyBarSub">Verifica tu fecha en el calendario online</span>
+    </div>
+    <div class="sticky-bar-actions">
+      <button type="button" class="btn-sticky-visit" data-open-flow="visita">📍 Coordinar Visita</button>
+      <button type="button" class="btn-sticky-quote" data-open-flow="cotizar">✨ Cotizar Evento</button>
+    </div>
+  </div>
+
+  <!-- Lightbox Modal for Gallery -->
+  <div class="lightbox-modal" id="lightboxModal" aria-hidden="true">
+    <button type="button" class="lb-close-btn" id="lbCloseBtn" aria-label="Cerrar vista ampliada">✕</button>
+    <div class="lb-inner">
+      <img id="lbImage" src="assets/hero_pabellon_bosque.jpg" alt="Vista ampliada">
       <p id="lbCaption"></p>
     </div>
   </div>
 
-  <a href="#cotizador" class="floating-wa">💬 Cotizar Fecha</a>
-
-  <script src="app.js?v=1.0"></script>
+  <script src="app.js?v=3.0"></script>
 </body>
 </html>
